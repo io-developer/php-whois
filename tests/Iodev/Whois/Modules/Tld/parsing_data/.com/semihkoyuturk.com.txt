@@ -1,0 +1,78 @@
+Domain Name: semihkoyuturk.com
+Registry Domain ID: 2015881728_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.apiname.com
+Registrar URL: http://apiname.com
+Updated Date:
+Creation Date:
+Registrar Registration Expiration Date: 2026-03-25T22:40:34Z
+Registrar: Atak Domain
+Registrar IANA ID: 1601
+Registrar Abuse Contact Email: domain@apiname.com
+Registrar Abuse Contact Phone: +90.2623259222
+Reseller: G?zel Hosting
+Domain Status: http://www.icann.org/epp#clientTransferProhibited
+Registry Registrant ID: DNA-DN-17639910
+Registrant Name: Guzel Hosting Musteri
+Registrant Organization: n/a
+Registrant Street: Icerenkoy Mh. Ertac Sk.
+Registrant Street: Ardil Is Merkezi 4/2
+Registrant Street:
+Registrant City: Istanbul
+Registrant State/Province: Atasehir
+Registrant Postal Code: 34752
+Registrant Country: TR
+Registrant Phone: +90.8508850558
+Registrant Phone Ext:
+Registrant Fax:
+Registrant Fax Ext:
+Registrant Email: bildirim@guzel.net.tr
+Registry Admin ID: DNA-DN-17639910
+Admin Name: Guzel Hosting Musteri
+Admin Organization: n/a
+Admin Street: Icerenkoy Mh. Ertac Sk.
+Admin Street: Ardil Is Merkezi 4/2
+Admin Street:
+Admin City: Istanbul
+Admin State/Province: Atasehir
+Admin Postal Code: 34752
+Admin Country: TR
+Admin Phone: +90.8508850558
+Admin Phone Ext:
+Admin Fax:
+Admin Fax Ext:
+Admin Email: bildirim@guzel.net.tr
+Registry Tech ID: DNA-DN-17639910
+Tech Name: Guzel Hosting Musteri
+Tech Organization: n/a
+Tech Street: Icerenkoy Mh. Ertac Sk.
+Tech Street: Ardil Is Merkezi 4/2
+Tech Street:
+Tech City: Istanbul
+Tech State/Province: Atasehir
+Tech Postal Code: 34752
+Tech Country: TR
+Tech Phone: +90.8508850558
+Tech Phone Ext:
+Tech Fax:
+Tech Fax Ext:
+Tech Email: bildirim@guzel.net.tr
+Name Server: ns1.infinityfree.com
+Name Server: ns2.infinityfree.com
+DNSSEC: unsigned
+URL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/
+>>> Last update of WHOIS database: 2025-08-25T02:32:48.670Z <<<
+
+For more information on Whois status codes, please visit https://www.icann.org/resources/pages/epp-status-codes-2014-06-16-en.
+This data is provided for information purposes, and to assist persons
+obtaining information about or related to domain name registration
+records. We do not guarantee its accuracy.
+By submitting a WHOIS query, you agree that you will use this data
+only for lawful purposes and that, under no circumstances, you will
+use this data to
+1) allow, enable, or otherwise support the transmission of mass
+unsolicited, commercial advertising or solicitations via E-mail
+(spam); or
+2) enable high volume, automated, electronic processes that apply
+to this WHOIS server.
+These terms may be changed without prior notice.
+By submitting this query, you agree to abide by this policy.
