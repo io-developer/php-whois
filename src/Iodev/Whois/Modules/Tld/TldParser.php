@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Iodev\Whois\Modules\Tld;
 
+#[\AllowDynamicProperties]
 abstract class TldParser
 {
     use TldParserDeprecated;

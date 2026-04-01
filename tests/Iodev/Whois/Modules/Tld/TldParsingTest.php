@@ -157,7 +157,7 @@ class TldParsingTest extends TestCase
         );
     }
 
-    public function getTestData()
+    public static function getTestData()
     {
         $resolveKeys = function($list) {
             $result = [];
