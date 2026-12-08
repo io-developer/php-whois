@@ -726,7 +726,6 @@
   {"zone": ".mn", "host": "whois.afilias-grs.info"},
   {"zone": ".mo", "host": "whois.monic.mo"},
   {"zone": ".mobi", "host": "whois.nic.mobi"},
-  {"zone": ".mobi", "host": "whois.dotmobiregistry.net"},
   {"zone": ".mobile", "host": "whois.nic.mobile"},
   {"zone": ".moda", "host": "whois.nic.moda"},
   {"zone": ".moe", "host": "whois.nic.moe"},
