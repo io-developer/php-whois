@@ -1,0 +1,3 @@
+The queried object does not exist: no matching objects found
+>>> Last update of Whois database: 2026-12-09T08:43:12.457Z <<<
+

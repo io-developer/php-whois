@@ -194,6 +194,10 @@ class TldParsingTest extends TestCase
             [ "free.ac", ".ac/free.txt", null ],
             [ "google.ac", ".ac/google.ac.txt", ".ac/google.ac.json" ],
 
+            // .AD
+            [ "free.ad", ".ad/free.txt", null ],
+            [ "morabanc.ad", ".ad/morabanc.ad.txt", ".ad/morabanc.ad.json" ],
+
             // .AE
             [ "free.ae", ".ae/free.txt", null ],
             [ "google.ae", ".ae/google.ae.txt", ".ae/google.ae.json" ],
