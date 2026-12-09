@@ -1,0 +1,51 @@
+Domain Name: morabanc.ad
+Registry Domain ID: D1522-AD
+Registrar URL: https://mundialtecnic.ad
+Updated Date: 2026-08-31T15:47:44.21Z
+Creation Date: 2011-09-05T12:00:00.0Z
+Registry Expiry Date: 2028-09-05T12:00:00.0Z
+Registrar: MUNDIAL TÈCNIC, S.L
+Registrar Abuse Contact Email: spi@andorra.ad
+Registrar Abuse Contact Phone: +376.864601
+Domain Status: ok https://icann.org/epp#ok
+Registry Registrant ID: 
+Registrant Name: 
+Registrant Organization: MORA BANC GRUP, S.A.
+Registrant Street: 
+Registrant City: 
+Registrant State/Province: 
+Registrant Postal Code: 
+Registrant Country: AD
+Registrant Phone: 
+Registrant Phone Ext: 
+Registrant Email: Please contact the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+Registry Admin ID: 
+Admin Name: 
+Admin Organization: 
+Admin Street: 
+Admin City: 
+Admin State/Province: 
+Admin Postal Code: 
+Admin Country: 
+Admin Phone: 
+Admin Phone Ext: 
+Admin Email: Please contact the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+Registry Tech ID: 
+Tech Name: 
+Tech Organization: 
+Tech Street: 
+Tech City: 
+Tech State/Province: 
+Tech Postal Code: 
+Tech Country: 
+Tech Phone: 
+Tech Phone Ext: 
+Tech Email: Please contact the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+Name Server: ns-968.awsdns-57.net
+Name Server: ns-1778.awsdns-30.co.uk
+Name Server: ns-231.awsdns-28.com
+Name Server: ns-1134.awsdns-13.org
+DNSSEC: unsigned
+IDN Tag:
+>>> Last update of Whois database: 2026-12-09T08:43:12.457Z <<<
+

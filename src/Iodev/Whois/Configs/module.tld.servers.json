@@ -15,6 +15,7 @@
   {"zone": ".aco", "host": "whois.nic.aco"},
   {"zone": ".active", "host": "whois.afilias-srs.net"},
   {"zone": ".actor", "host": "whois.nic.actor"},
+  {"zone": ".ad", "host": "whois.nic.ad"},
   {"zone": ".adac", "host": "whois.nic.adac"},
   {"zone": ".ads", "host": "whois.nic.google"},
   {"zone": ".adult", "host": "whois.nic.adult"},
